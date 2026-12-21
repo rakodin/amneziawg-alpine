@@ -1,13 +1,14 @@
 pkgname=amneziawg-tools
 pkgver=3.1.20260812
 fullver="${pkgver}"
-pkgrel=1
+pkgrel=2
 pkgdesc="AmneziaWG 3.1 tools"
 url="https://github.com/amnezia-vpn"
 arch="x86_64 aarch64"
 license="GPL-2.0-only"
 maintainer="DP <rak1@oxff.me.in>"
 depends="iproute2 bash openresolv"
+subpackages="$pkgname-openrc"
 source="
 amneziawg-tools-$fullver.tar.gz::https://github.com/amnezia-vpn/amneziawg-tools/archive/refs/tags/v$fullver.tar.gz
 awg-quick.init
